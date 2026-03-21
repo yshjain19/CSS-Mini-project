@@ -1,0 +1,126 @@
+* {
+    /* font-family: "Rubik Storm", system-ui; */
+    /* font-family: "Rubik Storm", system-ui; */
+    margin: 0px;
+    padding: 0px;
+}
+
+.main_box {
+    background-image: url("photo.jpg");
+    height: 100vh;
+    background-size: cover;
+}
+
+.btn_one {
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    position: absolute;
+    left: 15px;
+    line-height: 60px;
+    transition: 0.3s;
+}
+
+.sidebar_menu {
+    height: 100%;
+    width: 250px;
+    background-color: rgba(255, 255, 255, 0.1);
+    position: fixed;
+    left: -350px;
+    /* border: 2px solid white; */
+    box-shadow: 5px 0px 2px grey;
+    transition: 2s;
+}
+
+.sidebar_menu .logo a {
+    color: white;
+    position: absolute;
+    left: 40px;
+    text-decoration: none;
+    line-height: 60px;
+    box-shadow: 2px solid grey;
+    height: 20px;
+}
+
+.btn_two {
+    color: white;
+    opacity: 0.5;
+    font-weight: 700;
+    font-size: 20px;
+    position: absolute;
+    left: 230px;
+    line-height: 60px;
+    transition: 0.3s;
+}
+
+.sidebar_menu .menu {
+    color: white;
+    position: absolute;
+    width: 100%;
+    top: 70px;
+    /* height: 100px; */
+}
+
+.sidebar_menu .menu li {
+    margin-top: 5px;
+    padding: 2px 10px;
+    /* width: 150px; */
+    /* background-color: rgba(255, 255, 255, 0.2); */
+    transition: 0.3;
+}
+
+.sidebar_menu .menu a,
+i {
+    color: white;
+    text-decoration: none;
+}
+
+.sidebar_menu .menu i {
+    padding: 10px;
+}
+
+.social_media {
+    color: white;
+    opacity: 0.5;
+    position: absolute;
+    left: 25%;
+    bottom: 10%;
+    padding: 10px;
+}
+
+#check {
+    display: none;
+}
+
+.sidebar_menu .menu li:hover {
+    box-shadow: 0px 0px 5px gray;
+}
+
+.social_media i:hover {
+    color: white;
+    opacity: 1;
+    font-weight: 800;
+    font-size: large;
+}
+
+.btn_two i:hover {
+    font-size: 25px;
+    color: white;
+    opacity: 1;
+    /* font-weight: bolder; */
+}
+
+.btn_one i:hover {
+    font-size: 25px;
+    color: white;
+    opacity: 1;
+    /* font-weight: bolder; */
+}
+
+#check:checked~.sidebar_menu {
+    left: 0;
+}
+
+#check:checked~.btn_one {
+    opacity: 0;
+}
